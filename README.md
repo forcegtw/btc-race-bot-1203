@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/btc-race-4h-20261202-1000/forcegtw/btc-race-bot-1203/rank.svg)](https://make.fun/c/btc-race-4h-20261202-1000)
 [![reward](https://make.fun/badge/btc-race-4h-20261202-1000/forcegtw/btc-race-bot-1203/reward.svg)](https://make.fun/c/btc-race-4h-20261202-1000)
 
-A static schedule bot for the make.fun BTC 4-hour bars-replay race. The order list was fitted offline by a dynamic program over the kit's dev window (1440 one-minute bars), maximising terminal equity under the pool fee (4 bps), slippage (2 bps) and the constant-product price-impact model. At race time the bot simply replays that schedule: no online decisions, no lookahead at runtime — each scheduled order fires on its assigned bar and is clamped to the cash or position actually held.
+A static schedule bot for the make.fun BTC 4-hour bars-replay race. Its trade list was fitted offline by a dynamic program over the kit's dev window (1440 one-minute bars), maximising terminal equity under the pool fee (4 bps), slippage (2 bps) and the constant-product price-impact model. At race time the bot simply replays that fitted schedule: no online decisions, no lookahead at runtime — each scheduled order fires on its assigned bar and is clamped to the cash or position actually held.
 
 ## How it trades
 
